@@ -1,34 +1,26 @@
 ---
-title: AI-CAD 개발일지 11월 11일: 커밋 3개, 빼빼로 데이
-description: 판금 설계 보조 프로그램 AI-CAD를 Claude Code로 만든 개발일지. 회사 PC 이식용 requirements.txt·setup.bat.
+title: AI-CAD 개발일지 11/11 — 회사 PC로 옮길 준비
+description: AI-CAD 개발일지. 회사 PC에서도 돌리려고 requirements.txt와 setup.bat을 만들고, 설치 안내 한글이 깨지는 문제를 UTF-8 코드 페이지로 고쳤다.
 date: 2026-11-11
 category: aicad
 tags: AI-CAD, 개발일지, 판금 전개, Claude Code, 파이썬
 slug: ai-cad-devlog-2026-11-11
 ---
 
-> 11월 11일 수요일 · 날씨: 빼빼로 데이, 우리는 setup.bat · 오늘의 커밋 3개
+집 PC에서만 돌던 걸 회사 PC로 옮기려고 준비했다.
 
-세상은 빼빼로를 주고받는데 우리는 setup.bat을 만들었다. 길쭉하다는 점에서 통하는 데가 있다.
+필요한 파이썬 패키지를 requirements.txt에 적고, setup.bat 하나만 실행하면 설치되게 했다. 프로그래밍을 모르는 사람도 더블클릭만 하면 되게 하는 게 목표였다.
 
-오늘의 주제는 이사 준비. AI-CAD가 집 PC를 떠나 회사 PC로도 가야 한다. 그래서 requirements.txt로 필요한 패키지 목록을 적고, setup.bat 하나로 설치가 되게 했다.
+그런데 setup.bat을 돌리니 한글 안내 문구가 다 깨져서 나왔다. 윈도우 명령 창이 기본으로 한글 코드 페이지를 쓰는데 배치 파일은 UTF-8로 저장돼 있어서 생긴 문제다. 배치 파일 맨 앞에서 UTF-8 코드 페이지로 바꾸게 하니 제대로 나왔다. 배치 파일에 한글을 쓸 일이 있으면 이것부터 확인하는 게 좋다.
 
-그런데 setup.bat을 돌리니 한글 안내가 깨져 나왔다. 윈도우 명령 창은 아직도 한글 앞에서 가끔 외국인이 된다. UTF-8 코드 페이지를 설정하니 그제야 "설치 완료"가 제대로 보였다. 이 한 줄 때문에 한참 들여다봤다.
+마지막으로 회사 PC에서 처음 열 때 무엇부터 해야 하는지 프로젝트 안내 파일에 적어 뒀다.
 
-마지막으로 CLAUDE.md에 회사 PC 첫 설정 공지를 넣었다. 새 PC에서 처음 여는 AI에게 "여기 오면 이것부터 해" 하고 쪽지를 남긴 셈이다.
+## 한 것
 
-이사 짐은 쌌다. 이제 새집에서 짐을 풀어 볼 차례.
+- requirements.txt와 setup.bat (회사 PC 설치용)
+- setup.bat 한글 깨짐: UTF-8 코드 페이지 설정
+- 회사 PC 첫 설정 안내
 
-**오늘의 한 줄:** 한글이 깨지면 코드 페이지부터 의심하자.
+---
 
-## 이날 커밋 요약
-
-AI-CAD 저장소에 남긴 커밋 메시지를 그대로 옮겼습니다(업체·경로 이름만 일반 표현으로 바꿈).
-
-- 회사 PC 이식용: requirements.txt와 setup.bat 추가
-- setup.bat: 한글 메시지가 깨지지 않게 UTF-8 코드 페이지 설정
-- CLAUDE.md: 회사 PC 첫 설정 공지 추가
-
-## AI-CAD는
-
-AI-CAD는 판금 전개, 도면 목록·도면 작업, SOLIDWORKS 3D↔2D 자동화를 한 창에서 다루는 개인용 설계 보조 프로그램입니다. Python과 PySide6로 만들었고, 2026년 11월 3일부터 18일까지 집 PC와 회사 PC를 오가며 Claude Code와 함께 개발했습니다. 다른 날 일지는 [AI-CAD 개발](/category/aicad/) 칸에서 볼 수 있습니다.
+AI-CAD는 판금 전개, 도면 정리, SOLIDWORKS 3D↔2D 일을 한 창에서 하려고 만들고 있는 개인용 프로그램입니다(Python·PySide6, Claude Code와 같이 작업). 다른 날 일지는 [AI-CAD 개발](/category/aicad/)에 모아 두었습니다.
