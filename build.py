@@ -54,6 +54,9 @@ def page(title, desc, path, body, jsonld=None, og_type="website"):
     if SITE.get("adsense_client"):
         ads = (f'<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={SITE["adsense_client"]}" '
                'crossorigin="anonymous"></script>')
+    if SITE.get("cf_beacon_token"):
+        ads += ("<script defer src=\"https://static.cloudflareinsights.com/beacon.min.js\" "
+                f"data-cf-beacon='{{\"token\": \"{esc(SITE['cf_beacon_token'])}\"}}'></script>")
     verify = "".join(f'<meta name="{n}" content="{esc(SITE[k])}">' for k, n in
                      (("google_verification", "google-site-verification"), ("naver_verification", "naver-site-verification")) if SITE.get(k))
     nav = "".join(f'<a href="/category/{k}/">{esc(v)}</a>' for k, v in SITE["categories"].items())
