@@ -5,6 +5,7 @@ date: 2026-12-07
 category: lisp
 tags: AutoCAD LT 2024, 리습, AutoLISP, acadltdoc.lsp, vla
 slug: autocad-lt-2024-lisp-support
+hold: "> 확인 필요:" 줄 남음(회사 LT에서 vla-get-name 결과 적기) — 주인 확인 후 지움
 ---
 
 AutoCAD LT는 오랫동안 리습(AutoLISP)을 못 썼습니다. **2024 버전부터 LT에서도 리습을 쓸 수 있게 되었는데**, 정식 AutoCAD와 완전히 같지는 않습니다. 인터넷에서 받은 리습이 LT에서 안 돌아가는 경우 대부분은 이 차이 때문입니다. 이 글에서는 LT 2024 리습에서 되는 것과 안 되는 것을 표로 정리하고, 안 될 때 대신 쓰는 방법까지 적습니다. 내용은 Autodesk의 AutoCAD LT 2024 도움말과 새 기능 안내를 바탕으로 했습니다.
