@@ -77,3 +77,4 @@
 | 예약 작업이 커밋만 하고 사이트에 안 올라감 | 위 push 로그인 문제 → `git status -sb`의 `ahead N` 확인 후 push |
 | humanize `verify_gates` P3 FAIL(heading_lost·footnote_anchor) | 번호 목록·수식 괄호 오탐 → 실제 제목·수치 변화만 직접 대조 |
 | PowerShell에서 한글 출력 깨짐 | `$env:PYTHONIOENCODING='utf-8'` |
+| 발행 직후 새 글이 200인데 `check.py --live`는 404 | 배포 직후 1~2분은 새 글 주소가 200·404로 섞여 나옴(퍼지는 중으로 보임) → 10번쯤 동시에 불러 모두 200이 된 뒤 `check.py --live`를 다시 돌린다 |
